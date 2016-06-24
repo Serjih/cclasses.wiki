@@ -160,7 +160,7 @@ int main() {
     printf("o_2 = MyClass(%d, %s)\n", o_2->get_a(o_2), o_2->get_b(o_2));
 
     delete_(MyClass)(o_1);  // dynamic memory allocates for all objects of cclasses
-    delete_(MyClass)(o_2);  // then always free them!
+    delete_(MyClass)(o_2);  // then always free it!
 
     return 0;
 }
