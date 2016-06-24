@@ -25,7 +25,7 @@ destructor_(MyClass);
 #endif // MY_CLASS_H
 ```
 
-If we replaces all macroses, we'll see following code:
+If we replace all macroses, we'll see following code:
 ```C
 #ifndef MY_CLASS_H
 #define MY_CLASS_H
